@@ -1,0 +1,11 @@
+Name: Obikudo Emmanuel
+
+Matric Number: 22CG031896
+
+Algorithm: Random Forest Classifier
+
+Persistence Method: Pickle
+
+Live URL: flvcfzob6t5umb2ihu54px.streamlit.app
+
+GitHub Link: https://github.com/Kudokage/Titanic-Survival-Prediction-System
